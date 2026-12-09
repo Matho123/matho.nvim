@@ -1,24 +1,24 @@
 vim.g.colors_name = "matho"
 
 local textPalette = {
-    background = "#000000",
-    base = "#dddddd",
-    muted = "#aaaaaa",
-    definition = "#99c6fc",
+    background = "#181818",
+    base = "#e4e4e4",
+    muted = "#afafaf",
+    definition = "#a2c2e2",
 
-    comment = "#f0c674",
-    exit = "#b4d173",
+    comment = "#e2d9a2",
+    exit = "#e2a2a3",
 
-    character = "#dd859b",
-    constant = "#b69ee2",
+    character = "#c1d580",
+    constant = "#c6b7e2",
 }
 
 local uiPalette = {
     muted = "#8b8b8b",
     search = "#aa80a2",
     searchDarker = "#65435e",
-    cursorLine = "#1a1a1a",
-    visual = "#393939",
+    cursorLine = "#212121",
+    visual = "#373932",
     whitespace = "#303030",
     separator = "#404040",
     status = "#2a2a2a",
@@ -27,5 +27,12 @@ local uiPalette = {
     warning = "#ef982d",
     feedback = "#8eb56a",
 }
+
+-- some comment
+function someFunc() 
+    local x = 100
+
+    return x 
+end
 
 require('matho').setup(textPalette, uiPalette)
