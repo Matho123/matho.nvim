@@ -18,7 +18,7 @@ function M.setup(textPalette, uiPalette)
     local hl = {}
 
     hl.common = {
-        LineNr = { fg = textPalette.muted },
+        LineNr = { fg = uiPalette.linenumber },
         CursorLineNr = { fg = textPalette.base, fmt = "bold" },
         CursorLine = { bg = uiPalette.cursorLine },
         Directory = { fg = textPalette.definition, fmt = "bold" },

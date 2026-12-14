@@ -14,6 +14,7 @@ local textPalette = {
 }
 
 local uiPalette = {
+    linenumber = "#808080",
     muted = "#8b8b8b",
     search = "#aa80a2",
     searchDarker = "#65435e",
